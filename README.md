@@ -1,5 +1,5 @@
 # why_nehaa
-# 💫 About Me:
+# ✨ About Me:
 🔭 I’m currently working on building my DSA and Web Development skills  <br>👯 I’m looking to collaborate on open source projects  <br>🤝 I’m looking for help with problem solving and competitive programming  <br>🌱 I’m currently learning Data Structures, Algorithms and Web Development  <br>💬 Ask me about C++, Java, Python and Tech in general  <br>⚡ Fun fact: I love playing chess ♟️
 
 
